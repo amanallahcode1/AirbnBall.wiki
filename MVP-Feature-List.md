@@ -13,7 +13,7 @@
 **2. Hosting on Heroku**
 ***
 
-**3. Adding to portfolio **
+**3. Adding to portfolio**
 ***
 
 * Logged in users can add stocks to their portfolio(buy).
