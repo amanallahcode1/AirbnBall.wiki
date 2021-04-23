@@ -3,15 +3,10 @@
 
 HODL, a Robinhood clone, is an application that allows users to interact with stocks and view detailed analyses on them. The equities that are listed are referred to as 'meme stocks' and can be added to a user's portfolio or watchlist. 
 
-## [Feature List](https://github.com/OndreWilliams/TownSquare/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/amanallahcode1/HODL/wiki/MVP-Feature-List)
 
 ***
 #### List of features needed for the minimum viable product, MVP
-
-## [User Stories](https://github.com/OndreWilliams/TownSquare/wiki/User-Stories)
-
-***
-#### List of user stories for each feature
 
 ## [Database Schema](https://github.com/OndreWilliams/TownSquare/wiki/Database-Schema)
 
