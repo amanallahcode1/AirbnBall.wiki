@@ -8,7 +8,7 @@ HODL, a Robinhood clone, is an application that allows users to interact with st
 ***
 #### List of features needed for the minimum viable product, MVP
 
-## [Database Schema](https://github.com/OndreWilliams/TownSquare/wiki/Database-Schema)
+## [Database Schema](https://github.com/amanallahcode1/HODL/wiki/Schema)
 
 ***
 #### Schema of the PostgresQL database
