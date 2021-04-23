@@ -1,4 +1,4 @@
-## Townsquare, a StackOverflow clone, is a web app where users can talk about local events, restaurants, activities and engage in light discussion.
+## HODL, a Robinhood clone, is a web app where users can have access to hot and highly discussed equities.
 
 **1. Account Creation:**
 ***
