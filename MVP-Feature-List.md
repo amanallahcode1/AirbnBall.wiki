@@ -16,7 +16,7 @@
 **3. Adding to portfolio**
 ***
 
-* Logged in users can add stocks to their portfolio(buy).
+* Logged in users can add stocks to their portfolio (buy).
 * Logged in users can delete stocks from their portfolio (sell).
 
 **4. Posting to watchlist**
