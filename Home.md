@@ -13,12 +13,11 @@ HODL, a Robinhood clone, is an application that allows users to interact with st
 ***
 #### Schema of the PostgresQL database
 
-## [API Documentation](https://github.com/OndreWilliams/TownSquare/wiki/API-Documentation)
-
+## [API Documentation](https://github.com/amanallahcode1/HODL/wiki/Backend-Routes)
 ***
 #### API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Frontend Routes](https://github.com/OndreWilliams/TownSquare/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/amanallahcode1/HODL/wiki/Frontend-Routes)
 
 ***
-#### Routes that return an HTML page that the user can interact with
+#### Routes that return a compelling UI that the user can interact with
