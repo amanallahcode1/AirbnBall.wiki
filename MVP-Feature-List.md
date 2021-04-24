@@ -19,12 +19,10 @@
 * Logged in users can view a list of courts in their area.
 * Logged in users can search for courts by area.
 
-**4. Posting to watchlist**
+**4.Bookings**
 ***
 
-* Logged in users can select certain stocks and post them to their watchlist.
-* Logged in users can delete stocks from their watchlist.
-* All users can view their personal watchlist.
+* Logged in users can book available sports.
 
 **5. Searching for Stocks**
 ***
