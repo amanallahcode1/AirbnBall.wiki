@@ -1,4 +1,4 @@
-# Welcome to the HODL wiki!
+# Welcome to the AirbnBall wiki!
 #### This app will be based on [Airbnb](https://airbnb.com).
 
 AirbnBall, an AirBnB clone, is a single-page application that allows users to book and review basketball courts in their area.
