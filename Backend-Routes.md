@@ -13,7 +13,7 @@
 
 ***
 ## Portfolio
-    * A logged in user may delete one of their own assets by removing it from the list of assets in their portfolio without doing a hard refresh.
+   * A logged in user may delete one of their own assets by removing it from the list of assets in their portfolio without doing a hard refresh.
      * This would be done asynchronously.
        * `DELETE /api/portfolio/stock/:id`
 
