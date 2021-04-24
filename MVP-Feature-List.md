@@ -22,9 +22,11 @@
 **4. Bookings**
 ***
 
-* Logged in users can book available sports.
+* Logged in users can book available courts.
 
-**5. Searching for Stocks**
+**5. Reviews**
 ***
 
-* Logged in users can search for a stock using their ticker symbol.
+* Logged in users can leave reviews of booked spots.
+* Logged in users can view, edit, and delete their reviews.
+* Users can see other reviews
