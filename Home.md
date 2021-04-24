@@ -1,5 +1,5 @@
 # Welcome to the HODL wiki!
-#### This app will be based on [Robinhood](https://robinhood.com/us/en/).
+#### This app will be based on [Airbnb](https://airbnb.com).
 
 HODL, a Robinhood clone, is an application that allows users to interact with stocks and view detailed analyses on them. The equities that are listed are referred to as 'meme stocks' and can be added to a user's portfolio or watchlist. 
 
