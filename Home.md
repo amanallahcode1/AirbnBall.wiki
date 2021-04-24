@@ -1,23 +1,23 @@
 # Welcome to the HODL wiki!
 #### This app will be based on [Airbnb](https://airbnb.com).
 
-HODL, a Robinhood clone, is an application that allows users to interact with stocks and view detailed analyses on them. The equities that are listed are referred to as 'meme stocks' and can be added to a user's portfolio or watchlist. 
+AirbnBall, an AirBnB clone, is a single-page application that allows users to book and review basketball courts in their area.
 
-## [Feature List](https://github.com/amanallahcode1/HODL/wiki/MVP-Feature-List)
+## [Feature List](https://github.com/amanallahcode1/AirbnBall/wiki/MVP-Feature-List)
 
 ***
 #### List of features needed for the minimum viable product, MVP
 
-## [Database Schema](https://github.com/amanallahcode1/HODL/wiki/Schema)
+## [Database Schema](https://github.com/amanallahcode1/AirbnBall/wiki/Schema)
 
 ***
 #### Schema of the PostgresQL database
 
-## [API Documentation](https://github.com/amanallahcode1/HODL/wiki/Backend-Routes)
+## [API Documentation](https://github.com/amanallahcode1/AirbnBall/wiki/Backend-Routes)
 ***
 #### API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Frontend Routes](https://github.com/amanallahcode1/HODL/wiki/Frontend-Routes)
+## [Frontend Routes](https://github.com/amanallahcode1/AirbnBall/wiki/Frontend-Routes)
 
 ***
 #### Routes that return a compelling UI that the user can interact with
