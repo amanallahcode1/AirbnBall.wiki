@@ -19,7 +19,7 @@
 * Logged in users can view a list of courts in their area.
 * Logged in users can search for courts by area.
 
-**4.Bookings**
+**4. Bookings**
 ***
 
 * Logged in users can book available sports.
