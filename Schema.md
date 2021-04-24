@@ -1,4 +1,4 @@
-![dbSchema](https://dbdiagram.io/embed/60848c61b29a09603d11fbf3)
+[dbSchema](https://dbdiagram.io/embed/60848c61b29a09603d11fbf3)
 
 ## users
 
