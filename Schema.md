@@ -11,14 +11,49 @@
 | createdAt   | datetime  | not null             |
 | updatedAt   | datetime  | not null             |
 
-## Assets
+## spots
 
 | column name | data type |        details       |
 | ----------- | --------- | -------------------- |
 | id          | integer   | not null, serial, pk |
-| name        | string    | not null             |
+| title       | string    | not null             |
+| address     | string    | not null             |
+| city        | string    | not null             |
+| description | text      | not null             |
 | price       | integer   | not null             |
-| description | string    | not null             |
+| lat         | float     | not null             |
+| lng         | float     | not null             |
+| userId      | integer   | not null, fk         |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
+*  userId references users table
+
+## bookings
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| startDate   | datetime  | not null             |
+| endDate     | datetime  | not null             |
+| userId      | integer   | not null, fk         |
+| spotId      | integer   | not null, fk         |
+| createdAt   | datetime  | not null             |
+| updatedAt   | datetime  | not null             |
+*  userId references users table
+*  spotId references spots table
+
+## spots
+
+| column name | data type |        details       |
+| ----------- | --------- | -------------------- |
+| id          | integer   | not null, serial, pk |
+| title       | string    | not null             |
+| address     | string    | not null             |
+| city        | string    | not null             |
+| description | text      | not null             |
+| price       | integer   | not null             |
+| lat         | float     | not null             |
+| lng         | float     | not null             |
 | userId      | integer   | not null, fk         |
 | createdAt   | datetime  | not null             |
 | updatedAt   | datetime  | not null             |
