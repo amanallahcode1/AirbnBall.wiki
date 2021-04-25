@@ -5,7 +5,7 @@
 | column name | data type |        details       |
 | ----------- | --------- | -------------------- |
 | id          | integer   | not null, serial, pk |
-| full_name   | string    | not null, unique     |
+| fullName   | string    | not null, unique     |
 | email       | string    | not null, unique     |
 | hPassword   | string    | not null, unique     |
 | createdAt   | datetime  | not null             |
